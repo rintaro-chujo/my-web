@@ -2990,6 +2990,64 @@
     "authors": [
       {
         "name": {
+          "en": "Chujo, Rintaro",
+          "ja": "中條, 麟太郎"
+        }
+      },
+      {
+        "name": {
+          "en": "Akiyama, Mitsuaki",
+          "ja": "秋山, 満昭"
+        }
+      },
+      {
+        "name": {
+          "en": "Jamieson, Jack",
+          "ja": "ジェミソン, ジャック"
+        }
+      },
+      {
+        "name": {
+          "en": "Watanabe, Junji",
+          "ja": "渡邊, 淳司"
+        }
+      },
+      {
+        "name": {
+          "en": "Hautasaari, Ari",
+          "ja": "ハウタサーリ, アリ"
+        }
+      },
+      {
+        "name": {
+          "en": "Naemura, Takeshi",
+          "ja": "苗村, 健"
+        }
+      }
+    ],
+    "title": {
+      "en": "EmoJammer",
+      "ja": "EmoJammer"
+    },
+    "booktitle": {
+      "en": "III Exhibition 2026",
+      "ja": "東京大学制作展2026"
+    },
+    "year": "2026",
+    "month": "11",
+    "links": [
+      {
+        "label": "Web",
+        "url": "https://www.iiiexhibition.com/2026/main"
+      }
+    ],
+    "lang": "ja"
+  },
+  {
+    "category": "exhibition",
+    "authors": [
+      {
+        "name": {
           "en": "Affective Design Lab",
           "ja": "Affective Design Lab"
         }
