@@ -172,8 +172,8 @@ function buildHTML(data) {
     </section>
 
     <section id="experience" class="section">
-      <h2><span lang="en">Academic and Work Experience</span><span lang="ja">研究・職歴</span></h2>
-      <div id="experience-list" class="list-section">${bilingualBlock(lang => buildExperience(data.experience, lang))}</div>
+      <h2><span lang="en">Research, Work, and Teaching Experience</span><span lang="ja">研究・職歴・教歴</span></h2>
+      <div id="experience-list" class="list-section">${bilingualBlock(lang => buildExperience([...data.experience, ...data.teaching], lang))}</div>
     </section>
 
     <section id="grants" class="section">

@@ -1,0 +1,38 @@
+[
+  {
+    "title": {
+      "en": "Teaching Assistant, Information",
+      "ja": "「情報」ティーチング・アシスタント"
+    },
+    "organization": {
+      "en": "College of Arts and Sciences, The University of Tokyo",
+      "ja": "東京大学 教養学部"
+    },
+    "period": {
+      "en": "2024-2026 (S semesters)",
+      "ja": "2024–2026年度（Sセメスター）"
+    },
+    "description": {
+      "en": "Developed exercise materials and facilitated exercises for first-year undergraduate students in the humanities.",
+      "ja": "文系の学部1年生を対象とする授業において、演習課題の教材作成と演習の実施を担当。"
+    }
+  },
+  {
+    "title": {
+      "en": "Teaching Assistant, Creative Engineering Project II: EdTech Project",
+      "ja": "創造性工学プロジェクトⅡ「EdTechプロジェクト」ティーチング・アシスタント"
+    },
+    "organization": {
+      "en": "School of Engineering, The University of Tokyo",
+      "ja": "東京大学 大学院工学系研究科"
+    },
+    "period": {
+      "en": "Oct. 2021 - Jan. 2022",
+      "ja": "2021年10月 - 2022年1月"
+    },
+    "description": {
+      "en": "Supported the delivery of a course attended by students ranging from first-year undergraduates to graduate students.",
+      "ja": "学部1年生から大学院生までが参加する授業において、授業進行を支援。"
+    }
+  }
+]

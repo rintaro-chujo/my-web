@@ -68,6 +68,7 @@ Formatting logic shared by the site and the CV lives in [lib/render.js](lib/rend
     ├── profile.json        # Name, bio, contact info
     ├── education.json      # Education history
     ├── experience.json     # Academic & work experience
+    ├── teaching.json       # Teaching experience (one entry per course)
     ├── grants.json         # Grants & honors
     ├── categories.json     # Publication category definitions
     ├── publications.json   # Publications (BibTeX-style fields)
