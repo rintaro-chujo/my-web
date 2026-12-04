@@ -405,8 +405,8 @@
     "year": "2026",
     "month": "12",
     "award": {
-      "en": "Nominated for Best Technical Design Paper Award",
-      "ja": "Best Technical Design Paper Award ノミネート"
+      "en": "Nominated for Best Technical Design Paper Award, top 5%",
+      "ja": "Best Technical Design Paper Award ノミネート, 上位5%"
     },
     "links": [],
     "lang": "en"
@@ -1044,6 +1044,51 @@
     "year": "2022",
     "month": "7",
     "links": [],
+    "lang": "en"
+  },
+  {
+    "category": "intl-reviewed",
+    "authors": [
+      {
+        "name": {
+          "en": "Seong, Young ah",
+          "ja": "Seong, Young ah"
+        }
+      },
+      {
+        "name": {
+          "en": "Chujo, Rintaro",
+          "ja": "中條, 麟太郎"
+        }
+      },
+      {
+        "name": {
+          "en": "Yahagi, Yuchi",
+          "ja": "Yahagi, Yuchi"
+        }
+      },
+      {
+        "name": {
+          "en": "Nakahashi, Yuri",
+          "ja": "Nakahashi, Yuri"
+        }
+      }
+    ],
+    "title": {
+      "en": "Prototyping with Kamisama: Learn to Design in More-Than-Human Networks with Japanese Spirits as Relational Proxies",
+      "ja": "Prototyping with Kamisama: Learn to Design in More-Than-Human Networks with Japanese Spirits as Relational Proxies"
+    },
+    "booktitle": "Cumulus Dunedin 2026 (X-session / Workshop)",
+    "location": "Dunedin, New Zealand",
+    "paper_id": "#561",
+    "year": "2026",
+    "month": "11",
+    "links": [
+      {
+        "label": "Program",
+        "url": "https://cumulusdunedin2026.com/x-sessions-field-trips/"
+      }
+    ],
     "lang": "en"
   },
   {

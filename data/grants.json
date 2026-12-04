@@ -1,6 +1,38 @@
 [
   {
     "title": {
+      "en": "2026 APSCE Excellence Scholarship Award",
+      "ja": "2026 APSCE Excellence Scholarship Award"
+    },
+    "date": {
+      "en": "Dec. 2026",
+      "ja": "2026年12月"
+    },
+    "description": {
+      "en": "The 34th International Conference on Computers in Education (ICCE 2026).",
+      "ja": "第34回International Conference on Computers in Education (ICCE 2026)。"
+    },
+    "year": "2026",
+    "month": "12"
+  },
+  {
+    "title": {
+      "en": "Best Technical Design Paper Award Nomination (top 5%), ICCE 2026",
+      "ja": "Best Technical Design Paper Award ノミネート（上位5%）, ICCE 2026"
+    },
+    "date": {
+      "en": "Dec. 2026",
+      "ja": "2026年12月"
+    },
+    "description": {
+      "en": "Letting Learners Shape What to Reflect On: Design Principles for an LLM-Based Skill Analytics System",
+      "ja": "Letting Learners Shape What to Reflect On: Design Principles for an LLM-Based Skill Analytics System"
+    },
+    "year": "2026",
+    "month": "12"
+  },
+  {
+    "title": {
       "en": "Human Interface Society Academic Encouragement Award",
       "ja": "ヒューマンインタフェース学会 学術奨励賞"
     },

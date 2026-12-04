@@ -1,6 +1,20 @@
 [
   {
     "title": {
+      "en": "Visiting Researcher",
+      "ja": "Visiting Researcher（客員研究員）"
+    },
+    "organization": {
+      "en": "University College London (UCL)",
+      "ja": "University College London (UCL)"
+    },
+    "period": {
+      "en": "Dec. 2026 - Present",
+      "ja": "2026年12月 - 現在"
+    }
+  },
+  {
+    "title": {
       "en": "Research Fellowships for Young Scientists (DC1)",
       "ja": "特別研究員 (DC1)"
     },
@@ -23,8 +37,8 @@
       "ja": "東京大学 インクルーシブ工学連携研究機構 (RIISE)"
     },
     "period": {
-      "en": "Apr. 2023 - Present",
-      "ja": "2023年4月 - 現在"
+      "en": "Apr. 2023 - Sep. 2026",
+      "ja": "2023年4月 - 2026年9月"
     }
   },
   {
@@ -37,8 +51,8 @@
       "ja": "東京大学×NTT サステナブルウェルビーイング社会連携講座"
     },
     "period": {
-      "en": "Jan. 2026 - Present",
-      "ja": "2026年1月 - 現在"
+      "en": "Jan. 2026 - Sep. 2026",
+      "ja": "2026年1月 - 2026年9月"
     }
   },
   {
@@ -51,8 +65,8 @@
       "ja": "法政大学 デザイン工学部"
     },
     "period": {
-      "en": "Dec. 2024 - Mar. 2025, May 2025 - Present",
-      "ja": "2024年12月 - 2025年3月、2025年5月 - 現在"
+      "en": "Dec. 2024 - Mar. 2025, May 2025 - Sep. 2026",
+      "ja": "2024年12月 - 2025年3月、2025年5月 - 2026年9月"
     }
   },
   {
