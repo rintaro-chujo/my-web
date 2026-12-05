@@ -17,6 +17,7 @@ const {
   formatAuthors,
   hasEqualContribution,
   sortByDate,
+  sortExperience,
   formatVenue,
   groupPublications,
 } = require('./lib/render');
@@ -196,7 +197,7 @@ function buildCVHTML(data, lang, updated) {
 ${buildHeader(data.profile, lang)}
 ${section('education', L.education, buildEducation(data.education, lang))}
 ${section('publications', L.publications, buildPublications(data.publications, data.categories, lang))}
-${section('experience', L.experience, buildExperience([...data.experience, ...data.teaching], lang))}
+${section('experience', L.experience, buildExperience(sortExperience([...data.experience, ...data.teaching]), lang))}
 ${section('grants', L.grants, buildGrants(data.grants, lang))}
 ${section('service', L.service, buildService(data.service, lang))}
 </body>

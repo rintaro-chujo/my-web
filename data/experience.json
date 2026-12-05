@@ -9,8 +9,22 @@
       "ja": "University College London (UCL)"
     },
     "period": {
-      "en": "Dec. 2026 - Present",
-      "ja": "2026年12月 - 現在"
+      "en": "2026-Present",
+      "ja": "2026-現在"
+    }
+  },
+  {
+    "title": {
+      "en": "Representative Director",
+      "ja": "代表取締役"
+    },
+    "organization": {
+      "en": "Not Yet, But Here Inc.",
+      "ja": "株式会社 Not Yet, But Here"
+    },
+    "period": {
+      "en": "2026-Present",
+      "ja": "2026-現在"
     }
   },
   {
@@ -23,50 +37,50 @@
       "ja": "日本学術振興会"
     },
     "period": {
-      "en": "Apr. 2025 - Present",
-      "ja": "2025年4月 - 現在"
+      "en": "2025-Present",
+      "ja": "2025-現在"
     }
   },
   {
     "title": {
       "en": "Research Assistant",
-      "ja": "リサーチアシスタント"
+      "ja": "リサーチ・アシスタント"
     },
     "organization": {
       "en": "Research Institute for Inclusive Society through Engineering (RIISE), The University of Tokyo",
       "ja": "東京大学 インクルーシブ工学連携研究機構 (RIISE)"
     },
     "period": {
-      "en": "Apr. 2023 - Sep. 2026",
-      "ja": "2023年4月 - 2026年9月"
+      "en": "2023-2026",
+      "ja": "2023-2026"
     }
   },
   {
     "title": {
       "en": "Research Assistant",
-      "ja": "リサーチアシスタント"
+      "ja": "リサーチ・アシスタント"
     },
     "organization": {
       "en": "UTokyo×NTT Sustainable Well-being Social Collaboration Initiative",
       "ja": "東京大学×NTT サステナブルウェルビーイング社会連携講座"
     },
     "period": {
-      "en": "Jan. 2026 - Sep. 2026",
-      "ja": "2026年1月 - 2026年9月"
+      "en": "2026",
+      "ja": "2026"
     }
   },
   {
     "title": {
       "en": "Research Assistant",
-      "ja": "リサーチアシスタント"
+      "ja": "リサーチ・アシスタント"
     },
     "organization": {
       "en": "Faculty of Engineering and Design, Hosei University",
       "ja": "法政大学 デザイン工学部"
     },
     "period": {
-      "en": "Dec. 2024 - Mar. 2025, May 2025 - Sep. 2026",
-      "ja": "2024年12月 - 2025年3月、2025年5月 - 2026年9月"
+      "en": "2024-2026",
+      "ja": "2024-2026"
     }
   },
   {
@@ -79,8 +93,8 @@
       "ja": "株式会社iMago"
     },
     "period": {
-      "en": "Jul. 2024 - Present",
-      "ja": "2024年7月 - 現在"
+      "en": "2024-Present",
+      "ja": "2024-現在"
     }
   },
   {
@@ -93,8 +107,8 @@
       "ja": "独立行政法人情報処理推進機構 (IPA)"
     },
     "period": {
-      "en": "Jul. 2022 - Feb. 2023",
-      "ja": "2022年7月 - 2023年2月"
+      "en": "2022-2023",
+      "ja": "2022-2023"
     }
   },
   {
@@ -107,8 +121,8 @@
       "ja": "株式会社LearnWiz"
     },
     "period": {
-      "en": "Mar. 2022 - Mar. 2025",
-      "ja": "2022年3月 - 2025年3月"
+      "en": "2022-2025",
+      "ja": "2022-2025"
     },
     "description": {
       "en": "Responsible for developing and operating \"LearnWiz One\", an opinion-gathering tool based on the research about Educational Technology working with Dr. Lui Yoshida.",

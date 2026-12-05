@@ -10,6 +10,7 @@ const {
   formatAuthors,
   hasEqualContribution,
   sortByDate,
+  sortExperience,
   formatVenue,
   groupPublications,
   copyRecursive,
@@ -173,7 +174,7 @@ function buildHTML(data) {
 
     <section id="experience" class="section">
       <h2><span lang="en">Research, Work, and Teaching Experience</span><span lang="ja">研究・職歴・教歴</span></h2>
-      <div id="experience-list" class="list-section">${bilingualBlock(lang => buildExperience([...data.experience, ...data.teaching], lang))}</div>
+      <div id="experience-list" class="list-section">${bilingualBlock(lang => buildExperience(sortExperience([...data.experience, ...data.teaching]), lang))}</div>
     </section>
 
     <section id="grants" class="section">
