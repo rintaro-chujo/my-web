@@ -1188,6 +1188,10 @@
     },
     "year": "2026",
     "month": "12",
+    "award": {
+      "en": "Best Interactive Presentation Award",
+      "ja": "最優秀インタラクティブ発表賞受賞"
+    },
     "links": [],
     "lang": "ja"
   },

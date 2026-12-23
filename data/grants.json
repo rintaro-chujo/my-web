@@ -1,6 +1,22 @@
 [
   {
     "title": {
+      "en": "HCG Symposium 2026 Best Interactive Presentation Award",
+      "ja": "HCGシンポジウム2026 最優秀インタラクティブ発表賞"
+    },
+    "date": {
+      "en": "Dec. 2026",
+      "ja": "2026年12月"
+    },
+    "description": {
+      "en": "Effects of InsideMates, Multiple AI Agents Based on the Multivocality of the Self, on Daily Reflection",
+      "ja": "自己の多声性に基づくマルチAIエージェント「InsideMates」が日々の内省に与える影響"
+    },
+    "year": "2026",
+    "month": "12"
+  },
+  {
+    "title": {
       "en": "2026 APSCE Excellence Scholarship Award",
       "ja": "2026 APSCE Excellence Scholarship Award"
     },
