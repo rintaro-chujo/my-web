@@ -416,6 +416,45 @@
     "authors": [
       {
         "name": {
+          "en": "Chujo, Rintaro",
+          "ja": "中條, 麟太郎"
+        }
+      },
+      {
+        "name": {
+          "en": "Takaki, Ken",
+          "ja": "高木, 健"
+        }
+      },
+      {
+        "name": {
+          "en": "Suzuki, Misa",
+          "ja": "鈴木, 美彩"
+        }
+      },
+      {
+        "name": {
+          "en": "Ando, Asuka",
+          "ja": "安東, 明珠花"
+        }
+      }
+    ],
+    "title": {
+      "en": "SignWarriors: Expressive Signing Game for Hearing Parents",
+      "ja": "SignWarriors: Expressive Signing Game for Hearing Parents"
+    },
+    "booktitle": "42nd Annual CSUN Assistive Technology Conference (CSUN 2027), Innovation Track",
+    "location": "Anaheim, CA, USA",
+    "year": "2027",
+    "month": "3",
+    "links": [],
+    "lang": "en"
+  },
+  {
+    "category": "intl-reviewed",
+    "authors": [
+      {
+        "name": {
           "en": "Hino, Rei",
           "ja": "日野, 玲"
         }
