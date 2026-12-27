@@ -14,7 +14,7 @@ const {
   escapeHTML,
   periodYears,
   stripTrailingPeriod,
-  formatAuthors,
+  formatByline,
   hasEqualContribution,
   sortByDate,
   sortExperience,
@@ -144,7 +144,7 @@ function buildPublications(publications, categories, lang) {
     const items = entries.map(entry => {
       // Entries flagged lang:"en" keep their English metadata in both builds.
       const entryLang = entry.lang === 'en' ? 'en' : lang;
-      const authors = escapeHTML(formatAuthors(entry.authors, entryLang));
+      const byline = escapeHTML(formatByline(entry, entryLang));
       const title = escapeHTML(t(entry.title, entryLang));
       const venue = escapeHTML(formatVenue(entry, entryLang));
       const doi = entry.doi
@@ -160,7 +160,7 @@ function buildPublications(publications, categories, lang) {
         ? ` <span class="cv-links">${entry.links.filter(l => l.url)
             .map(l => `<a href="${l.url}">[${escapeHTML(l.label)}]</a>`).join(' ')}</span>`
         : '';
-      return `<li>${authors}. <span class="cv-pub-title">&ldquo;${title},&rdquo;</span> ${venue}${doi}${award}${equalNote}${links}</li>`;
+      return `<li>${byline}. <span class="cv-pub-title">&ldquo;${title},&rdquo;</span> ${venue}${doi}${award}${equalNote}${links}</li>`;
     }).join('');
 
     return `<h3>${escapeHTML(t(category, lang))}</h3><ol class="cv-pub-list">${items}</ol>`;

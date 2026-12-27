@@ -413,7 +413,8 @@
   },
   {
     "category": "intl-reviewed",
-    "authors": [
+    "authors": [],
+    "presenters": [
       {
         "name": {
           "en": "Chujo, Rintaro",

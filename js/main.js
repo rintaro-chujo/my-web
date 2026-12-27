@@ -29,6 +29,14 @@ function formatAuthors(authors, langOverride) {
   }).join(', ');
 }
 
+function formatByline(entry, lang) {
+  if (entry.presenters?.length) {
+    const label = (lang || currentLang) === 'ja' ? '発表者：' : 'Presenters: ';
+    return label + entry.presenters.map(p => displayName(p.name, lang)).join(', ');
+  }
+  return formatAuthors(entry.authors, lang);
+}
+
 function hasEqualContribution(authors) {
   return Array.isArray(authors) && authors.some(a => a.equal);
 }
@@ -137,7 +145,7 @@ function renderPublications(publications, categories) {
 
     const entriesHTML = entries.map(entry => {
       const entryLang = entry.lang === 'en' ? 'en' : null;
-      const authors = formatAuthors(entry.authors, entryLang);
+      const byline = formatByline(entry, entryLang);
       const title = t(entry.title, entryLang);
       const venue = formatVenue(entry, entryLang);
       const doi = entry.doi ? ` <a href="${entry.doi}" target="_blank">${entry.doi}</a>` : '';
@@ -149,7 +157,7 @@ function renderPublications(publications, categories) {
 
       return `
         <li class="pub-entry">
-          ${authors}. "${title}," ${venue}${doi}${award}${equalNote}${links}
+          ${byline}. "${title}," ${venue}${doi}${award}${equalNote}${links}
         </li>
       `;
     }).join('');

@@ -7,7 +7,7 @@ const {
   escapeHTML,
   periodYears,
   stripTrailingPeriod,
-  formatAuthors,
+  formatByline,
   hasEqualContribution,
   sortByDate,
   sortExperience,
@@ -87,7 +87,7 @@ function buildPublications(publications, categories, lang) {
   return groupPublications(publications, categories).map(({ category: cat, entries }) => {
     const entriesHTML = entries.map(entry => {
       const entryLang = entry.lang === 'en' ? 'en' : lang;
-      const authors = formatAuthors(entry.authors, entryLang);
+      const byline = formatByline(entry, entryLang);
       const title = t(entry.title, entryLang);
       const venue = formatVenue(entry, entryLang);
       const doi = entry.doi ? ` <a href="${entry.doi}" target="_blank">${entry.doi}</a>` : '';
@@ -98,7 +98,7 @@ function buildPublications(publications, categories, lang) {
         : '';
       return `
         <li class="pub-entry">
-          ${authors}. "${title}," ${venue}${doi}${award}${equalNote}${links}
+          ${byline}. "${title}," ${venue}${doi}${award}${equalNote}${links}
         </li>
       `;
     }).join('');

@@ -111,6 +111,7 @@ Publications are a flat array in `publications.json`. Each entry references a ca
 |-------|-------------|---------|
 | `category` | Category ID from categories.json | `"journal"` |
 | `authors` | Array of author objects | See below |
+| `presenters` | For presentations without an author byline, list the speakers here and set `authors` to `[]`. | Same name format as `authors` |
 | `title` | Paper title (bilingual) | `{"en": "...", "ja": "..."}` |
 | `lang` | Entry language (`"en"` or `"ja"`). English entries display in English even in JP mode | `"en"` |
 | `journal` | Journal name | `"IEICE Transactions..."` |
